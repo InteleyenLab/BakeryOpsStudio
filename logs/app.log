@@ -1,0 +1,992 @@
+2025-03-15 15:46:15,703 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 15:46:15,742 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 15:46:15,763 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 15:46:16,096 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 15:46:16,379 - database - INFO - Tablas creadas correctamente
+2025-03-15 15:46:16,381 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 15:46:19,816 - database - ERROR - Error de base de datos: no such column: contenido_neto
+2025-03-15 15:46:19,816 - repository - ERROR - Error al obtener todos los insumos: no such column: contenido_neto
+2025-03-15 15:46:19,917 - main - CRITICAL - Error no manejado: setValue(self, val: int): argument 1 has unexpected type 'float'
+Traceback (most recent call last):
+  File "d:\DESARROLLOS\COSTOS\main.py", line 58, in run_app
+    main()
+    ~~~~^^
+  File "d:\DESARROLLOS\COSTOS\ui\main_window.py", line 107, in main
+    window = MainWindow()
+  File "d:\DESARROLLOS\COSTOS\ui\main_window.py", line 34, in __init__
+    self.setup_ui()
+    ~~~~~~~~~~~~~^^
+  File "d:\DESARROLLOS\COSTOS\ui\main_window.py", line 62, in setup_ui
+    self.receta_tab = RecetaTab(self.db_manager, self.receta_repository, self.ingrediente_repository, self.insumo_repository)
+                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\DESARROLLOS\COSTOS\ui\receta_tab.py", line 34, in __init__
+    self.setup_ui()
+    ~~~~~~~~~~~~~^^
+  File "d:\DESARROLLOS\COSTOS\ui\receta_tab.py", line 117, in setup_ui
+    self.margen_sugerido.setValue(DEFAULT_MARGIN)
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^
+TypeError: setValue(self, val: int): argument 1 has unexpected type 'float'
+2025-03-15 15:51:55,453 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 15:51:55,456 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 15:51:55,469 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 15:51:55,734 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 15:51:56,472 - database - INFO - Tablas creadas correctamente
+2025-03-15 15:51:56,474 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 15:51:59,109 - main - CRITICAL - Error no manejado: 'MainWindow' object has no attribute 'guardar_cambios'
+Traceback (most recent call last):
+  File "d:\DESARROLLOS\COSTOS\main.py", line 58, in run_app
+    main()
+    ~~~~^^
+  File "d:\DESARROLLOS\COSTOS\ui\main_window.py", line 107, in main
+    window = MainWindow()
+  File "d:\DESARROLLOS\COSTOS\ui\main_window.py", line 34, in __init__
+    self.setup_ui()
+    ~~~~~~~~~~~~~^^
+  File "d:\DESARROLLOS\COSTOS\ui\main_window.py", line 78, in setup_ui
+    save_shortcut.activated.connect(self.guardar_cambios)
+                                    ^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'MainWindow' object has no attribute 'guardar_cambios'
+2025-03-15 15:54:10,437 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 15:54:10,438 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 15:54:10,438 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 15:54:10,460 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 15:54:10,466 - database - INFO - Tablas creadas correctamente
+2025-03-15 15:54:10,467 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 16:03:42,547 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 16:03:42,548 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:03:42,549 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 16:03:42,586 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:03:42,593 - database - INFO - Tablas creadas correctamente
+2025-03-15 16:03:42,595 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 16:13:08,467 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 16:13:08,468 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:13:08,469 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 16:13:08,510 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:13:08,517 - database - INFO - Tablas creadas correctamente
+2025-03-15 16:13:08,522 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 16:23:51,554 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 16:23:51,555 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:23:51,594 - database - ERROR - Error de base de datos: no such table: insumos
+2025-03-15 16:23:51,594 - database - ERROR - Error al corregir contenido_neto de insumos: no such table: insumos
+2025-03-15 16:23:51,595 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 16:23:51,617 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:23:52,224 - database - INFO - Tablas creadas correctamente
+2025-03-15 16:23:52,225 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 16:23:52,227 - database - INFO - Añadiendo insumos de muestra...
+2025-03-15 16:23:52,952 - database - INFO - Se añadieron 8 insumos de muestra
+2025-03-15 16:23:52,963 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 16:29:30,612 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 16:29:30,613 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:29:30,714 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 16:29:30,715 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 16:29:30,738 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:29:30,741 - database - INFO - Tablas creadas correctamente
+2025-03-15 16:29:30,742 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 16:29:30,743 - database - INFO - Ya existen 8 insumos en la base de datos
+2025-03-15 16:29:30,744 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 16:43:00,120 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 16:43:00,122 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:43:00,128 - database - INFO - Tablas creadas correctamente
+2025-03-15 16:43:00,129 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 16:43:00,131 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 16:43:00,133 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 16:43:00,134 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 16:43:00,176 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 16:43:00,185 - database - INFO - Tablas creadas correctamente
+2025-03-15 16:43:00,187 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 16:43:00,189 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 16:43:00,191 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 17:07:42,947 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:07:42,948 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:07:42,952 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:07:42,952 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:07:42,953 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:07:42,963 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:07:43,100 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:07:43,100 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:07:43,135 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:07:43,138 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:07:43,139 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:07:43,140 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 17:07:43,141 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 17:07:50,443 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:07:50,444 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:07:50,463 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:07:50,463 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:07:50,464 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 17:07:50,466 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:07:50,468 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:07:50,469 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:07:50,495 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:07:50,499 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:07:50,502 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:07:50,504 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 17:07:50,505 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 17:20:32,902 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:20:32,903 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:20:32,905 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:20:32,906 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:20:32,906 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 17:20:32,907 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:20:32,908 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:20:32,908 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:20:32,935 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:20:32,938 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:20:32,938 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:20:32,939 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 17:20:32,940 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 17:23:53,679 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:23:53,680 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:23:53,682 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:23:53,683 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:23:53,683 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 17:23:53,684 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:23:53,685 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:23:53,685 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:23:53,706 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:23:53,708 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:23:53,708 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:23:53,711 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 17:23:53,712 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 17:36:04,575 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:36:04,576 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:36:04,579 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:36:04,580 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:36:04,581 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:36:04,582 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:36:04,583 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:36:04,583 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:36:49,432 - main - INFO - Autenticación cancelada o fallida
+2025-03-15 17:37:14,319 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:37:14,319 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:37:14,324 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:37:14,325 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:37:14,325 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:37:14,326 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:37:14,327 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:37:14,327 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:37:28,376 - main - INFO - Autenticación cancelada o fallida
+2025-03-15 17:40:05,838 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:40:05,839 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:40:05,845 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:40:05,845 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:40:05,847 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:40:05,848 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:40:05,850 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:40:05,850 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:40:13,239 - main - INFO - Usuario autenticado: admin
+2025-03-15 17:40:13,240 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:40:13,243 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:40:13,244 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:40:13,245 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:40:13,283 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 17:46:37,752 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:46:37,753 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:46:37,756 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:46:37,757 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:46:37,758 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:46:37,759 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:46:37,759 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:46:37,759 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:46:47,119 - main - INFO - Usuario autenticado: admin
+2025-03-15 17:46:47,127 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:46:47,135 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:46:47,135 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:46:47,136 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:46:47,137 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 17:47:22,570 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 17:47:22,571 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:47:22,574 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:47:22,574 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:47:22,575 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:47:22,576 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 17:47:22,576 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 17:47:22,576 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 17:47:29,571 - main - INFO - Usuario autenticado: admin
+2025-03-15 17:47:29,579 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 17:47:29,582 - database - INFO - Tablas creadas correctamente
+2025-03-15 17:47:29,588 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 17:47:29,590 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 17:47:29,591 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 18:00:40,524 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 18:00:40,525 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 18:00:40,773 - database - INFO - Tablas creadas correctamente
+2025-03-15 18:00:40,774 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 18:00:40,775 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 18:00:40,776 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 18:00:40,777 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 18:00:40,777 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 18:00:52,285 - main - INFO - Usuario autenticado: admin
+2025-03-15 18:00:52,287 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 18:00:52,301 - database - INFO - Tablas creadas correctamente
+2025-03-15 18:00:52,301 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 18:00:52,302 - database - INFO - Ya existen 9 insumos y 1 recetas en la base de datos
+2025-03-15 18:00:52,303 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 18:05:46,335 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 18:05:46,336 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 18:05:46,341 - database - INFO - Tablas creadas correctamente
+2025-03-15 18:05:46,342 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 18:05:46,343 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 18:05:46,345 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 18:05:46,346 - database - INFO - Datos inválidos limpiados de la base de datos
+2025-03-15 18:05:46,346 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 18:05:57,392 - main - INFO - Usuario autenticado: admin
+2025-03-15 18:05:57,394 - database - INFO - Conexión exitosa a la base de datos: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 18:05:57,400 - database - INFO - Tablas creadas correctamente
+2025-03-15 18:05:57,400 - database - INFO - Verificando si es necesario añadir datos de muestra...
+2025-03-15 18:05:57,401 - database - INFO - Ya existen 8 insumos y 1 recetas en la base de datos
+2025-03-15 18:05:57,402 - database - INFO - Esquema de base de datos verificado y actualizado
+2025-03-15 19:34:06,779 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 19:34:07,046 - database - INFO - Conexión exitosa: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 19:34:07,541 - database - INFO - Tablas creadas correctamente
+2025-03-15 19:34:07,542 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-15 19:34:07,544 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 19:34:07,545 - database - INFO - No se encontraron datos inválidos
+2025-03-15 19:34:07,545 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 19:42:14,722 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-15 19:42:14,847 - database - INFO - Conexión exitosa: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 19:42:14,872 - database - INFO - Tablas creadas correctamente
+2025-03-15 19:42:14,873 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-15 19:42:14,874 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-15 19:42:14,875 - database - INFO - No se encontraron datos inválidos
+2025-03-15 19:42:14,875 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-15 19:42:31,443 - main - INFO - Usuario autenticado: admin
+2025-03-15 19:42:31,457 - database - INFO - Conexión exitosa: d:\DESARROLLOS\COSTOS\recetas.db
+2025-03-15 19:42:31,467 - database - INFO - Tablas creadas correctamente
+2025-03-15 19:42:31,470 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-15 19:42:31,482 - database - INFO - Esquema verificado y actualizado
+2025-03-15 19:42:31,488 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-15 19:42:31,997 - main_window - INFO - Ventana principal inicializada
+2025-03-15 21:24:21,019 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 20:45:47,832 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 20:45:47,838 - database - INFO - Conexión exitosa: e:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 20:45:47,850 - database - INFO - Tablas creadas correctamente
+2025-03-16 20:45:47,852 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-16 20:45:47,855 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 20:45:47,856 - database - INFO - No se encontraron datos inválidos
+2025-03-16 20:45:47,856 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 20:46:00,202 - main - INFO - Usuario autenticado: admin
+2025-03-16 20:46:00,217 - database - INFO - Conexión exitosa: e:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 20:46:00,230 - database - INFO - Tablas creadas correctamente
+2025-03-16 20:46:00,239 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-16 20:46:00,244 - database - INFO - Esquema verificado y actualizado
+2025-03-16 20:46:00,245 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 20:46:00,329 - main_window - INFO - Ventana principal inicializada
+2025-03-16 21:17:11,066 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 21:17:11,073 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 21:17:11,084 - database - INFO - Tablas creadas correctamente
+2025-03-16 21:17:11,085 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-16 21:17:11,087 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 21:17:11,088 - database - INFO - No se encontraron datos inválidos
+2025-03-16 21:17:11,089 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 21:17:19,683 - main - INFO - Autenticación cancelada o fallida
+2025-03-16 21:20:01,192 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 21:20:01,193 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 21:20:01,198 - database - INFO - Tablas creadas correctamente
+2025-03-16 21:20:01,203 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-16 21:20:01,211 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 21:20:01,213 - database - INFO - No se encontraron datos inválidos
+2025-03-16 21:20:01,214 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 21:20:38,174 - main - INFO - Usuario autenticado: admin
+2025-03-16 21:20:38,179 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 21:20:38,190 - database - INFO - Tablas creadas correctamente
+2025-03-16 21:20:38,192 - database - INFO - Ya existen 8 insumos y 1 recetas
+2025-03-16 21:20:38,195 - database - INFO - Esquema verificado y actualizado
+2025-03-16 21:20:38,196 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 21:20:38,319 - main_window - INFO - Ventana principal inicializada
+2025-03-16 21:39:22,277 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:07:14,678 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:07:14,679 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:07:14,683 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:07:14,684 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:07:14,685 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:07:14,686 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:07:14,686 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:07:30,190 - main - INFO - Autenticación cancelada o fallida
+2025-03-16 22:15:05,581 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:15:05,582 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:15:05,586 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:15:05,587 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:15:05,588 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:15:05,589 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:15:05,589 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:15:12,694 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:15:12,700 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:15:12,708 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:15:12,727 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:15:12,733 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:15:12,734 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:15:12,849 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:16:13,536 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:20:14,789 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:20:14,790 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:20:14,794 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:20:14,795 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:20:14,796 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:20:14,797 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:20:14,797 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:20:21,026 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:20:21,032 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:20:21,083 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:20:21,085 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:20:21,087 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:20:21,091 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:20:21,188 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:20:58,964 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:26:19,046 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:26:19,047 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:26:19,051 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:26:19,052 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:26:19,054 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:26:19,055 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:26:19,056 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:26:24,744 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:26:24,750 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:26:24,760 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:26:24,777 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:26:24,783 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:26:24,784 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:26:24,889 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:32:43,985 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:32:43,986 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:32:43,990 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:32:43,991 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:32:43,992 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:32:43,993 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:32:43,993 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:32:50,637 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:32:50,643 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:32:50,660 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:32:50,680 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:32:50,685 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:32:50,685 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:32:50,786 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:33:10,135 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:35:19,021 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:35:19,022 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:35:19,026 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:35:19,027 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:35:19,028 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:35:19,029 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:35:19,029 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:35:26,145 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:35:26,153 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:35:26,167 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:35:26,173 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:35:26,186 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:35:26,187 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:35:26,290 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:36:07,697 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:37:11,428 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:37:11,429 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:37:11,433 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:37:11,435 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:37:11,436 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:37:11,437 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:37:11,438 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:37:15,890 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:37:15,903 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:37:15,924 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:37:15,926 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:37:15,928 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:37:15,930 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:37:16,026 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:37:42,409 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:39:34,428 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:39:34,429 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:39:34,433 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:39:34,434 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:39:34,435 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:39:34,435 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:39:34,435 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:39:38,846 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:39:38,856 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:39:38,868 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:39:38,881 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:39:38,887 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:39:38,889 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:39:38,990 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:40:01,327 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:41:56,136 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:41:56,137 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:41:56,141 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:41:56,142 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:41:56,143 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:41:56,143 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:41:56,143 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:42:00,555 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:42:00,566 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:42:00,586 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:42:00,588 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:42:00,591 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:42:00,592 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:42:00,692 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:42:18,217 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:44:11,678 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:44:11,679 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:44:11,683 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:44:11,684 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:44:11,685 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:44:11,686 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:44:11,686 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:44:23,421 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:44:23,431 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:44:23,453 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:44:23,475 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:44:23,477 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:44:23,478 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:44:23,562 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:52:50,382 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 22:52:57,602 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:52:57,604 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:52:57,608 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:52:57,609 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:52:57,610 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:52:57,611 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:52:57,611 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:53:02,736 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:53:02,777 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:53:02,785 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:53:02,788 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:53:02,792 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:53:02,794 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:53:02,890 - main_window - INFO - Ventana principal inicializada
+2025-03-16 22:59:33,299 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 22:59:33,300 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:59:33,304 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:59:33,305 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:59:33,306 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 22:59:33,307 - database - INFO - No se encontraron datos inválidos
+2025-03-16 22:59:33,307 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 22:59:37,824 - main - INFO - Usuario autenticado: admin
+2025-03-16 22:59:37,835 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 22:59:37,854 - database - INFO - Tablas creadas correctamente
+2025-03-16 22:59:37,866 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 22:59:37,868 - database - INFO - Esquema verificado y actualizado
+2025-03-16 22:59:37,869 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 22:59:37,970 - main_window - INFO - Ventana principal inicializada
+2025-03-16 23:00:03,139 - repository - ERROR - Error al actualizar receta 1: 'margen_sugerido'
+2025-03-16 23:00:08,256 - repository - ERROR - Error al actualizar receta 1: 'margen_sugerido'
+2025-03-16 23:00:32,598 - repository - ERROR - Error al actualizar receta 1: 'margen_sugerido'
+2025-03-16 23:18:17,452 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 23:18:17,452 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:18:17,457 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:18:17,458 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 23:18:17,459 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 23:18:17,461 - database - INFO - No se encontraron datos inválidos
+2025-03-16 23:18:17,461 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 23:18:23,162 - main - INFO - Usuario autenticado: admin
+2025-03-16 23:18:23,176 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:18:23,194 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:18:23,208 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 23:18:23,211 - database - INFO - Esquema verificado y actualizado
+2025-03-16 23:18:23,214 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 23:18:23,313 - main_window - INFO - Ventana principal inicializada
+2025-03-16 23:24:17,983 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 23:24:17,984 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:24:17,988 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:24:17,989 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 23:24:17,991 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 23:24:17,993 - database - INFO - No se encontraron datos inválidos
+2025-03-16 23:24:17,993 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 23:24:22,436 - main - INFO - Usuario autenticado: admin
+2025-03-16 23:24:22,457 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:24:22,470 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:24:22,480 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 23:24:22,484 - database - INFO - Esquema verificado y actualizado
+2025-03-16 23:24:22,484 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 23:24:22,578 - main_window - INFO - Ventana principal inicializada
+2025-03-16 23:48:25,766 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 23:48:25,767 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:48:25,771 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:48:25,772 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 23:48:25,773 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 23:48:25,774 - database - INFO - No se encontraron datos inválidos
+2025-03-16 23:48:25,774 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 23:48:31,657 - main - INFO - Usuario autenticado: admin
+2025-03-16 23:48:31,670 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:48:31,719 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:48:31,723 - database - INFO - Ya existen 9 insumos y 1 recetas
+2025-03-16 23:48:31,728 - database - INFO - Esquema verificado y actualizado
+2025-03-16 23:48:31,729 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 23:48:31,817 - main_window - INFO - Ventana principal inicializada
+2025-03-16 23:51:10,792 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-16 23:52:23,004 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-16 23:52:23,005 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:52:23,009 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:52:23,011 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-16 23:52:23,013 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-16 23:52:23,014 - database - INFO - No se encontraron datos inválidos
+2025-03-16 23:52:23,014 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-16 23:52:27,461 - main - INFO - Usuario autenticado: admin
+2025-03-16 23:52:27,468 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-16 23:52:27,481 - database - INFO - Tablas creadas correctamente
+2025-03-16 23:52:27,501 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-16 23:52:27,504 - database - INFO - Esquema verificado y actualizado
+2025-03-16 23:52:27,510 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-16 23:52:27,613 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:15:06,941 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:15:06,942 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:15:06,944 - database - ERROR - Error de BD: no such column: rendimiento
+2025-03-17 00:15:06,953 - database - INFO - Columna de rendimiento agregada a la tabla insumos
+2025-03-17 00:15:06,962 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:15:06,964 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:15:06,965 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:15:06,966 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:15:06,966 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:15:11,314 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:15:11,330 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:15:11,344 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:15:11,353 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:15:11,356 - database - INFO - Esquema verificado y actualizado
+2025-03-17 00:15:11,358 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:15:11,447 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:16:03,301 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:16:12,317 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:16:12,318 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:16:12,324 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:16:12,326 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:16:12,329 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:16:12,331 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:16:12,332 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:16:17,474 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:16:17,493 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:16:17,506 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:16:17,509 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:16:17,511 - database - INFO - Esquema verificado y actualizado
+2025-03-17 00:16:17,512 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:16:17,727 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:17:06,346 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:17:19,315 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:17:19,315 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:17:19,320 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:17:19,321 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:17:19,322 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:17:19,322 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:17:19,323 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:17:25,374 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:17:25,387 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:17:25,405 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:17:25,408 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:17:25,410 - database - INFO - Esquema verificado y actualizado
+2025-03-17 00:17:25,412 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:17:25,517 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:23:18,581 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:23:18,582 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:23:18,586 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:23:18,587 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:23:18,589 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:23:18,589 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:23:18,589 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:23:48,408 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:23:48,418 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:23:48,436 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:23:48,455 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:23:48,462 - database - INFO - Esquema verificado y actualizado
+2025-03-17 00:23:48,468 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:23:48,568 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:24:40,558 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:27:05,404 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:27:05,405 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:27:05,409 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:27:05,410 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:27:05,412 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:27:05,413 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:27:05,413 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:27:08,999 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:27:09,009 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:27:09,031 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:27:09,034 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:27:09,039 - database - INFO - Esquema verificado y actualizado
+2025-03-17 00:27:09,042 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:27:09,137 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:27:20,405 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:29:56,273 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:29:56,274 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:29:56,274 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:29:56,275 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:29:56,275 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:29:56,275 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:29:56,276 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:30:00,731 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:30:00,744 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:30:00,746 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:30:00,749 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:30:00,749 - main_window - ERROR - Error al configurar base de datos: 'DatabaseManager' object has no attribute 'check_and_upgrade_schema'
+2025-03-17 00:30:04,397 - repository - ERROR - Error al obtener insumos: 'DatabaseManager' object has no attribute 'fetch_all'
+2025-03-17 00:30:04,402 - repository - ERROR - Error al obtener recetas: 'DatabaseManager' object has no attribute 'fetch_all'
+2025-03-17 00:30:04,402 - repository - ERROR - Error al obtener recetas: 'DatabaseManager' object has no attribute 'fetch_all'
+2025-03-17 00:30:04,410 - repository - ERROR - Error al obtener recetas: 'DatabaseManager' object has no attribute 'fetch_all'
+2025-03-17 00:30:04,432 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:30:09,951 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:32:26,553 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:32:26,553 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:32:26,554 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:32:26,555 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:32:26,555 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:32:26,555 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:32:26,555 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:32:33,989 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:32:34,001 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:32:34,008 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:32:34,010 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:32:34,015 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:32:34,124 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:32:57,724 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:33:22,095 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:33:22,098 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:33:22,099 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:33:22,100 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:33:22,101 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:33:22,101 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:33:22,102 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:33:26,498 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:33:26,499 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:33:26,500 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:33:26,501 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:33:26,502 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:33:26,635 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:33:35,075 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:39:16,213 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:39:16,214 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:39:16,214 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:39:16,215 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:39:16,215 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:39:16,215 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:39:16,216 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:39:22,444 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:39:22,454 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:39:22,469 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:39:22,489 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:39:22,493 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:39:22,591 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:39:56,500 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:40:08,380 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:40:08,383 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:40:08,383 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:40:08,385 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:40:08,385 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:40:08,386 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:40:08,386 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:40:12,858 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:40:12,865 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:40:12,867 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:40:12,869 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:40:12,873 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:40:13,004 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:45:59,220 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 00:51:43,971 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:51:43,972 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:51:43,972 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:51:43,973 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:51:43,973 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:51:43,973 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:51:43,974 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:51:49,269 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:51:49,288 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:51:49,288 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:51:49,289 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:51:49,290 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:51:49,400 - main_window - INFO - Ventana principal inicializada
+2025-03-17 00:59:08,808 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 00:59:08,809 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:59:08,809 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:59:08,810 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:59:08,811 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 00:59:08,811 - database - INFO - No se encontraron datos inválidos
+2025-03-17 00:59:08,811 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 00:59:43,946 - main - INFO - Usuario autenticado: admin
+2025-03-17 00:59:43,951 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 00:59:43,951 - database - INFO - Tablas creadas correctamente
+2025-03-17 00:59:43,952 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 00:59:44,001 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 00:59:44,119 - main_window - INFO - Ventana principal inicializada
+2025-03-17 01:02:29,785 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 01:02:37,653 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 01:02:37,655 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:02:37,656 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:02:37,657 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:02:37,658 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 01:02:37,658 - database - INFO - No se encontraron datos inválidos
+2025-03-17 01:02:37,659 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 01:02:43,977 - main - INFO - Usuario autenticado: admin
+2025-03-17 01:02:43,983 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:02:43,984 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:02:43,985 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:02:43,986 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 01:02:44,130 - main_window - INFO - Ventana principal inicializada
+2025-03-17 01:22:42,598 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 01:22:42,599 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:22:42,599 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:22:42,600 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:22:42,601 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 01:22:42,601 - database - INFO - No se encontraron datos inválidos
+2025-03-17 01:22:42,601 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 01:22:48,806 - main - INFO - Usuario autenticado: admin
+2025-03-17 01:22:48,812 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:22:48,814 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:22:48,825 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:22:48,826 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 01:22:48,970 - main_window - INFO - Ventana principal inicializada
+2025-03-17 01:37:46,229 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 01:40:35,418 - main - INFO - Iniciando Sistema de Cálculos para Repostería v1.0.0
+2025-03-17 01:40:35,420 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:40:35,421 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:40:35,422 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:40:35,423 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 01:40:35,424 - database - INFO - No se encontraron datos inválidos
+2025-03-17 01:40:35,425 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 01:40:40,210 - main - INFO - Usuario autenticado: admin
+2025-03-17 01:40:40,223 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:40:40,230 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:40:40,232 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:40:40,233 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 01:40:40,349 - main_window - INFO - Ventana principal inicializada
+2025-03-17 01:52:53,649 - main - INFO - Iniciando Sistema de Cálculo de Costos para Repostería v1.0.0
+2025-03-17 01:52:53,650 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:52:53,650 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:52:53,651 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:52:53,651 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 01:52:53,651 - database - INFO - No se encontraron datos inválidos
+2025-03-17 01:52:53,652 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 01:52:58,477 - main - INFO - Usuario autenticado: admin
+2025-03-17 01:52:58,490 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:52:58,511 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:52:58,517 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:52:58,521 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 01:52:58,627 - main_window - INFO - Ventana principal inicializada
+2025-03-17 01:53:08,740 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 01:53:26,925 - main - INFO - Iniciando Sistema de Cálculo de Costos para Repostería v1.0.0
+2025-03-17 01:53:26,926 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:53:26,926 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:53:26,927 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:53:26,928 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 01:53:26,928 - database - INFO - No se encontraron datos inválidos
+2025-03-17 01:53:26,929 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 01:53:31,170 - main - INFO - Usuario autenticado: admin
+2025-03-17 01:53:31,180 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:53:31,183 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:53:31,185 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:53:31,187 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 01:53:31,316 - main_window - INFO - Ventana principal inicializada
+2025-03-17 01:59:30,179 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 01:59:30,180 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:59:30,180 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:59:30,181 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:59:30,181 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 01:59:30,182 - database - INFO - No se encontraron datos inválidos
+2025-03-17 01:59:30,182 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 01:59:36,941 - main - INFO - Usuario autenticado: admin
+2025-03-17 01:59:36,953 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 01:59:36,957 - database - INFO - Tablas creadas correctamente
+2025-03-17 01:59:36,960 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 01:59:36,968 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 01:59:37,090 - main_window - INFO - Ventana principal inicializada
+2025-03-17 02:21:13,783 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 02:21:13,784 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 02:21:13,784 - database - INFO - Tablas creadas correctamente
+2025-03-17 02:21:13,785 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 02:21:13,785 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 02:21:13,786 - database - INFO - No se encontraron datos inválidos
+2025-03-17 02:21:13,786 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 02:21:20,378 - main - INFO - Usuario autenticado: admin
+2025-03-17 02:21:20,380 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 02:21:20,384 - database - INFO - Tablas creadas correctamente
+2025-03-17 02:21:20,385 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 02:21:20,445 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 02:21:20,540 - main_window - INFO - Ventana principal inicializada
+2025-03-17 02:37:55,400 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 02:37:55,401 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 02:37:55,401 - database - INFO - Tablas creadas correctamente
+2025-03-17 02:37:55,402 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 02:37:55,402 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 02:37:55,403 - database - INFO - No se encontraron datos inválidos
+2025-03-17 02:37:55,403 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 02:38:06,777 - main - INFO - Usuario autenticado: admin
+2025-03-17 02:38:06,784 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 02:38:06,835 - database - INFO - Tablas creadas correctamente
+2025-03-17 02:38:06,836 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 02:38:06,839 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 02:38:06,938 - main_window - INFO - Ventana principal inicializada
+2025-03-17 02:54:36,592 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 02:54:36,593 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 02:54:36,593 - database - INFO - Tablas creadas correctamente
+2025-03-17 02:54:36,594 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 02:54:36,594 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 02:54:36,595 - database - INFO - No se encontraron datos inválidos
+2025-03-17 02:54:36,595 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 02:54:43,000 - main - INFO - Usuario autenticado: admin
+2025-03-17 02:54:43,011 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 02:54:43,021 - database - INFO - Tablas creadas correctamente
+2025-03-17 02:54:43,022 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 02:54:43,023 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 02:54:43,140 - main_window - INFO - Ventana principal inicializada
+2025-03-17 03:37:39,612 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 03:37:39,613 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 03:37:39,613 - database - INFO - Tablas creadas correctamente
+2025-03-17 03:37:39,614 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 03:37:39,615 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 03:37:39,615 - database - INFO - No se encontraron datos inválidos
+2025-03-17 03:37:39,615 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 03:37:47,642 - main - INFO - Usuario autenticado: admin
+2025-03-17 03:37:47,651 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 03:37:47,651 - database - INFO - Tablas creadas correctamente
+2025-03-17 03:37:47,652 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 03:37:47,653 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 03:37:47,840 - main_window - INFO - Ventana principal inicializada
+2025-03-17 03:57:05,944 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 03:57:05,945 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 03:57:05,945 - database - INFO - Tablas creadas correctamente
+2025-03-17 03:57:05,946 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 03:57:05,946 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 03:57:05,947 - database - INFO - No se encontraron datos inválidos
+2025-03-17 03:57:05,947 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 03:57:13,713 - main - INFO - Usuario autenticado: admin
+2025-03-17 03:57:13,721 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 03:57:13,765 - database - INFO - Tablas creadas correctamente
+2025-03-17 03:57:13,766 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 03:57:13,772 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 03:57:13,874 - main_window - INFO - Ventana principal inicializada
+2025-03-17 03:58:15,348 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 04:06:13,321 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 04:06:13,321 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 04:06:13,322 - database - INFO - Tablas creadas correctamente
+2025-03-17 04:06:13,323 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 04:06:13,323 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 04:06:13,324 - database - INFO - No se encontraron datos inválidos
+2025-03-17 04:06:13,324 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 04:06:29,997 - main - INFO - Usuario autenticado: admin
+2025-03-17 04:06:30,002 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 04:06:30,002 - database - INFO - Tablas creadas correctamente
+2025-03-17 04:06:30,004 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 04:06:30,008 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 04:06:30,128 - main_window - INFO - Ventana principal inicializada
+2025-03-17 04:06:38,807 - exporters - INFO - Datos exportados correctamente a PDF: E:\CODE\HomeLab\Desarrollos\COSTOS\exports\costos_masa_20250317_040638.pdf
+2025-03-17 04:22:49,010 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 04:22:49,010 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 04:22:49,011 - database - INFO - Tablas creadas correctamente
+2025-03-17 04:22:49,011 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 04:22:49,012 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 04:22:49,012 - database - INFO - No se encontraron datos inválidos
+2025-03-17 04:22:49,012 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 04:22:57,401 - main - INFO - Usuario autenticado: admin
+2025-03-17 04:22:57,410 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 04:22:57,417 - database - INFO - Tablas creadas correctamente
+2025-03-17 04:22:57,418 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 04:22:57,419 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 04:22:57,542 - main_window - INFO - Ventana principal inicializada
+2025-03-17 04:23:01,191 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 11:09:25,810 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 11:09:25,814 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 11:09:25,814 - database - INFO - Tablas creadas correctamente
+2025-03-17 11:09:25,820 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 11:09:25,821 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 11:09:25,821 - database - INFO - No se encontraron datos inválidos
+2025-03-17 11:09:25,821 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 11:09:35,834 - main - INFO - Usuario autenticado: admin
+2025-03-17 11:09:35,843 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 11:09:35,848 - database - INFO - Tablas creadas correctamente
+2025-03-17 11:09:35,849 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 11:09:35,851 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 11:09:35,996 - main_window - INFO - Ventana principal inicializada
+2025-03-17 11:18:40,115 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 11:18:40,116 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 11:18:40,117 - database - INFO - Tablas creadas correctamente
+2025-03-17 11:18:40,118 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 11:18:40,118 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 11:18:40,119 - database - INFO - No se encontraron datos inválidos
+2025-03-17 11:18:40,119 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 11:18:51,912 - main - INFO - Usuario autenticado: admin
+2025-03-17 11:18:51,926 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 11:18:51,932 - database - INFO - Tablas creadas correctamente
+2025-03-17 11:18:51,936 - database - INFO - Ya existen 10 insumos y 1 recetas
+2025-03-17 11:18:51,937 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 11:18:52,045 - main_window - INFO - Ventana principal inicializada
+2025-03-17 12:55:23,717 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 12:55:32,088 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 12:55:32,090 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 12:55:32,091 - database - INFO - Tablas creadas correctamente
+2025-03-17 12:55:32,092 - database - INFO - Ya existen 53 insumos y 0 recetas
+2025-03-17 12:55:32,092 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 12:55:32,093 - database - INFO - No se encontraron datos inválidos
+2025-03-17 12:55:32,093 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 12:55:44,800 - main - INFO - Usuario autenticado: admin
+2025-03-17 12:55:44,820 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 12:55:44,822 - database - INFO - Tablas creadas correctamente
+2025-03-17 12:55:44,824 - database - INFO - Ya existen 53 insumos y 0 recetas
+2025-03-17 12:55:44,825 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 12:55:45,016 - main_window - INFO - Ventana principal inicializada
+2025-03-17 13:02:03,553 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 13:03:21,083 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 13:03:21,085 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:03:21,085 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:03:21,086 - database - INFO - Ya existen 53 insumos y 0 recetas
+2025-03-17 13:03:21,087 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 13:03:21,087 - database - INFO - No se encontraron datos inválidos
+2025-03-17 13:03:21,088 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 13:04:43,186 - main - INFO - Usuario autenticado: admin
+2025-03-17 13:04:43,188 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:04:43,191 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:04:43,192 - database - INFO - Ya existen 53 insumos y 0 recetas
+2025-03-17 13:04:43,193 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 13:04:43,398 - main_window - INFO - Ventana principal inicializada
+2025-03-17 13:13:39,637 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 13:17:50,210 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 13:17:50,211 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:17:50,211 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:17:50,212 - database - INFO - Ya existen 50 insumos y 0 recetas
+2025-03-17 13:17:50,212 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 13:17:50,212 - database - INFO - No se encontraron datos inválidos
+2025-03-17 13:17:50,212 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 13:17:56,539 - main - INFO - Usuario autenticado: admin
+2025-03-17 13:17:56,559 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:17:56,569 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:17:56,573 - database - INFO - Ya existen 50 insumos y 0 recetas
+2025-03-17 13:17:56,576 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 13:17:56,763 - main_window - INFO - Ventana principal inicializada
+2025-03-17 13:18:07,440 - main_window - INFO - Copia de seguridad creada: C:/Users/HomeLab/Desktop/recetas_backup_20250317_131801.db
+2025-03-17 13:18:16,502 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 13:18:49,005 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 13:18:49,006 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:18:49,006 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:18:49,007 - database - INFO - Ya existen 50 insumos y 0 recetas
+2025-03-17 13:18:49,008 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 13:18:49,008 - database - INFO - No se encontraron datos inválidos
+2025-03-17 13:18:49,008 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 13:18:55,635 - main - INFO - Usuario autenticado: admin
+2025-03-17 13:18:55,653 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:18:55,654 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:18:55,655 - database - INFO - Ya existen 50 insumos y 0 recetas
+2025-03-17 13:18:55,656 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 13:18:55,955 - main_window - INFO - Ventana principal inicializada
+2025-03-17 13:24:59,752 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 13:25:08,272 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 13:25:08,275 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:25:08,275 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:25:08,276 - database - INFO - Ya existen 50 insumos y 0 recetas
+2025-03-17 13:25:08,277 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 13:25:08,278 - database - INFO - No se encontraron datos inválidos
+2025-03-17 13:25:08,279 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 13:25:15,333 - main - INFO - Usuario autenticado: admin
+2025-03-17 13:25:15,337 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 13:25:15,337 - database - INFO - Tablas creadas correctamente
+2025-03-17 13:25:15,339 - database - INFO - Ya existen 50 insumos y 0 recetas
+2025-03-17 13:25:15,340 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 13:25:15,643 - main_window - INFO - Ventana principal inicializada
+2025-03-17 14:27:00,216 - main_window - INFO - Copia de seguridad creada: C:/Users/HomeLab/Desktop/recetas_backup_20250317_142653.db
+2025-03-17 14:27:16,412 - main_window - INFO - Copia de seguridad creada: C:/Users/HomeLab/Desktop/recetas_backup_20250317_142711.db
+2025-03-17 15:01:07,929 - main_window - INFO - Aplicación cerrada por el usuario
+2025-03-17 15:01:20,751 - main - INFO - Iniciando iRecipe v1.0.0
+2025-03-17 15:01:20,753 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 15:01:20,753 - database - INFO - Tablas creadas correctamente
+2025-03-17 15:01:20,754 - database - INFO - Ya existen 49 insumos y 1 recetas
+2025-03-17 15:01:20,755 - database - INFO - Todos los insumos tienen contenido_neto válido
+2025-03-17 15:01:20,755 - database - INFO - No se encontraron datos inválidos
+2025-03-17 15:01:20,756 - main - INFO - Conexión a la base de datos establecida correctamente
+2025-03-17 15:01:34,558 - main - INFO - Usuario autenticado: admin
+2025-03-17 15:01:34,570 - database - INFO - Conexión exitosa: E:\CODE\HomeLab\Desarrollos\COSTOS\recetas.db
+2025-03-17 15:01:34,572 - database - INFO - Tablas creadas correctamente
+2025-03-17 15:01:34,577 - database - INFO - Ya existen 49 insumos y 1 recetas
+2025-03-17 15:01:34,580 - main_window - INFO - Base de datos inicializada correctamente
+2025-03-17 15:01:34,877 - main_window - INFO - Ventana principal inicializada
+2025-03-17 15:23:16,211 - main_window - INFO - Aplicación cerrada por el usuario
