@@ -1,20 +1,41 @@
-# iRecipe V1.0
+# BakeryOpsStudio
 
-Primera iteración pública de iRecipe, un concepto de producto centrado en descubrir y organizar recetas.
+Herramienta de operación para panaderías y negocios de repostería.
 
-## Propósito
+## Problema
 
-Este repositorio conserva la versión inicial del producto y sirve como referencia para comparar decisiones de interfaz, flujo y alcance frente a iteraciones posteriores.
+Una panadería necesita saber cuánto cuesta realmente producir una tanda y qué precio mínimo sostiene el margen deseado.
+
+## Qué incluye
+
+- Modelo de costos por lote.
+- Costos de ingredientes, mano de obra y empaque.
+- Precio sugerido por unidad según margen.
+- Resumen de costo y facturación esperada.
+- Interfaz web heredada del prototipo y lógica Python separada para uso automatizado.
+
+## Arquitectura
+
+- `src/bakery_ops/production_plan.py`: dominio de costos y precio.
+- `tests/test_production_plan.py`: pruebas de cálculo.
+- `ui/`, `models/`, `data/`: capas existentes del prototipo operativo.
+
+## Uso local
+
+```bash
+python -m venv .venv
+.venv\\Scripts\\activate
+pip install -e .
+pytest
+```
+
+Ejemplo:
+
+```python
+from bakery_ops.production_plan import RecipeBatch
+print(RecipeBatch("Croissant de almendra", 24, 72000, 36000, 12000).production_summary())
+```
 
 ## Estado
 
-Prototipo / versión histórica. La documentación y el stack pueden evolucionar.
-
-## Enlaces
-
-- [Repositorio](https://github.com/InteleyenLab/iRecipe_V1.0)
-- [Versión posterior: iRecipe-2.0](https://github.com/InteleyenLab/iRecipe-2.0)
-
-## Nota
-
-Este README documenta el propósito verificable por el nombre y la evolución del proyecto sin atribuir funcionalidades que no están descritas en el repositorio.
+Prototipo funcional orientado a operación de panadería. Los precios deben contrastarse con costos reales, desperdicio y demanda local.
